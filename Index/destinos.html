@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossos Destinos | ExploraMundo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Explora<span>Mundo</span></a></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinos.html" class="active">Destinos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <h1>Explore Nossos Destinos</h1>
+        <p>Filtre por categoria e encontre sua próxima parada.</p>
+    </section>
+
+    <main class="container">
+        <div class="filters">
+            <button class="filter-btn active">Tudo</button>
+            <button class="filter-btn">Praia</button>
+            <button class="filter-btn">Montanha</button>
+            <button class="filter-btn">Cidades</button>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=500" alt="Bali">
+                <div class="card-body">
+                    <h3>Bali, Indonésia</h3>
+                    <p>Cultura rica, templos antigos e praias surreais.</p>
+                    <span class="price">A partir de R$ 7.200</span>
+                    <button class="btn-card">Ver Detalhes</button>
+                </div>
+            </div>
+            </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

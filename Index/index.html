@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploraMundo | Sua próxima aventura começa aqui</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">Explora<span>Mundo</span></h1>
+            <nav>
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinos.html">Destinos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="#" class="btn-primary">Minha Conta</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Descubra destinos extraordinários</h2>
+            <p>Onde a sua curiosidade encontra o lugar perfeito para descansar.</p>
+            
+            <div class="search-container">
+                <form action="destinos.html" method="GET" class="search-box">
+                    <div class="input-field">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" placeholder="Para onde vamos?" required>
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-calendar-alt"></i>
+                        <input type="text" placeholder="Quando?" onfocus="(this.type='date')">
+                    </div>
+                    <button type="submit" class="search-btn">
+                        <i class="fas fa-search"></i> <span>Pesquisar</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="destinations" id="destinos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pacotes em Destaque</h2>
+                <p>Os destinos mais amados pelos nossos viajantes este mês.</p>
+            </div>
+
+            <div class="grid">
+                <div class="card clickable-card" onclick="window.location.href='pacote-maldivas.html'">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600" alt="Maldivas">
+                        <span class="tag">Mais Vendido</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Maldivas: Bangalôs de Luxo</h3>
+                        <p>7 dias com tudo incluso no paraíso das águas azuis.</p>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="label">A partir de</span>
+                                <span class="price">R$ 4.500</span>
+                            </div>
+                            <button class="btn-sm">Ver Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card clickable-card" onclick="window.location.href='pacote-suica.html'">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600" alt="Alpes Suíços">
+                        <span class="tag">Inverno</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Alpes Suíços: Neve e Charme</h3>
+                        <p>Viva a magia das montanhas com experiências exclusivas.</p>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="label">A partir de</span>
+                                <span class="price">R$ 5.200</span>
+                            </div>
+                            <button class="btn-sm">Ver Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card clickable-card" onclick="window.location.href='pacote-japao.html'">
+                    <div class="card-image">
+                        <img src="caption.jpg" alt="Tóquio">
+                    </div>
+                    <div class="card-body">
+                        <h3>Tóquio: Tradição e Futuro</h3>
+                        <p>Uma imersão cultural na metrópole mais vibrante do mundo.</p>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="label">A partir de</span>
+                                <span class="price">R$ 6.800</span>
+                            </div>
+                            <button class="btn-sm">Ver Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2 class="logo">Explora<span>Mundo</span></h2>
+                <p>Transformando sonhos de viagem em realidade desde 2010.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ExploraMundo Viagens - Todos os direitos reservados.</p>
+            <p>&copy; Desencolvido por João Victor Brás (16)99289-8687</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+<?php /* arquivo cadastro.php conforme enviado na conversa */ ?>
